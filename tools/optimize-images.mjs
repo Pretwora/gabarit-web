@@ -15,12 +15,6 @@ const OUT = path.join(ROOT, 'assets', 'img');
 const SELECTION = [
   // hero: стрелок в тёмном зале, драматичный свет
   { src: [PHOTOS, 'DSC04182.jpg'], slug: 'hero', widths: [1280, 2560] },
-  // о клубе
-  { src: [PHOTOS, '361A0547_ЧБ.jpg'], slug: 'about-trainer', widths: [800, 1600] },
-  { src: [COLOR, 'DSC02440.JPG'], slug: 'about-bows', widths: [800, 1600] },
-  // программы обучения
-  { src: [PHOTOS, 'IMG_8375.JPG'], slug: 'program-start', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSC03623.JPG'], slug: 'program-level', widths: [800, 1600] },
   // галерея
   { src: [PHOTOS, '361A6925.JPG'], slug: 'gallery-01', widths: [800, 1600] },
   { src: [PHOTOS, 'DSC01186.jpg'], slug: 'gallery-02', widths: [800, 1600] },

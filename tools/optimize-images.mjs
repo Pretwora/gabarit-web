@@ -11,22 +11,18 @@ const COLOR = path.join(ROOT, 'Цвет');
 const GABARIT = 'E:/Projects/Gabarit';
 const OUT = path.join(ROOT, 'assets', 'img');
 
-// Отбор кадров (из 64 исходных). slug — имя файла на сайте.
+// Отбор кадров — только папка «Цвет» (правка заказчика). slug — имя файла на сайте.
+// Имена photo-* вместо прежних hero-*/gallery-* — чтобы кэш Pages не отдал старые картинки.
 const SELECTION = [
-  // hero: стрелок в тёмном зале, драматичный свет
-  { src: [PHOTOS, 'DSC04182.jpg'], slug: 'hero', widths: [1280, 2560] },
-  // галерея
-  { src: [PHOTOS, '361A6925.JPG'], slug: 'gallery-01', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSC01186.jpg'], slug: 'gallery-02', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSCF0069.jpg'], slug: 'gallery-03', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSC08239.JPG'], slug: 'gallery-04', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSCF0556.JPG'], slug: 'gallery-05', widths: [800, 1600] },
-  { src: [PHOTOS, 'IMG_8330.JPG'], slug: 'gallery-06', widths: [800, 1600] },
-  { src: [COLOR, 'DSC02784.JPG'], slug: 'gallery-07', widths: [800, 1600] },
-  { src: [PHOTOS, 'NA_AVU_3J6A5470.jpg'], slug: 'gallery-08', widths: [800, 1600] },
-  { src: [PHOTOS, 'IMG_9553.JPG'], slug: 'gallery-09', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSC05597.JPG'], slug: 'gallery-10', widths: [800, 1600] },
-  { src: [PHOTOS, 'DSC02798.JPG'], slug: 'gallery-11', widths: [800, 1600] },
+  // hero: лучница на изготовке — единственный крупный портретный кадр серии
+  { src: [COLOR, 'DSC02748.JPG'], slug: 'photo-hero', widths: [1280, 1920, 2560] },
+  // галерея: чередование портретных и общих планов
+  { src: [COLOR, 'DSC02440.JPG'], slug: 'photo-01', widths: [800, 1600] },
+  { src: [COLOR, 'DSC02772.JPG'], slug: 'photo-02', widths: [800, 1600] },
+  { src: [COLOR, 'DSC02532.JPG'], slug: 'photo-03', widths: [800, 1600] },
+  { src: [COLOR, 'DSC02786.JPG'], slug: 'photo-04', widths: [800, 1600] },
+  { src: [COLOR, 'DSC02784.JPG'], slug: 'photo-05', widths: [800, 1600] },
+  { src: [COLOR, 'DSC02787.JPG'], slug: 'photo-06', widths: [800, 1600] },
 ];
 
 // Скриншоты приложения (уже webp, только копируем)

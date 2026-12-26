@@ -1,0 +1,340 @@
+/* Ссылки в секции приложения на сайте школы. */
+.app-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  margin-top: var(--s-5);
+  font-size: 15px;
+}
+
+.app-links a,
+.page-end a,
+.policy a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: var(--text-tertiary);
+}
+
+.app-links a:hover,
+.page-end a:hover,
+.policy a:hover {
+  text-decoration-color: var(--accent);
+  color: #fff;
+}
+
+.app-page {
+  overflow-wrap: anywhere;
+}
+
+.page-width {
+  width: min(1056px, 100% - 2 * var(--s-5));
+  margin-inline: auto;
+}
+
+.app-page a:focus-visible,
+.questions summary:focus-visible,
+.app-links a:focus-visible {
+  outline: 3px solid #ff7b71;
+  outline-offset: 4px;
+}
+
+.app-bar {
+  border-bottom: 1px solid var(--border);
+  margin-bottom: clamp(32px, 5vw, 64px);
+}
+
+.app-bar .page-width,
+.app-bar nav,
+.app-brand,
+.page-end {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+}
+
+.app-bar .page-width,
+.page-end {
+  justify-content: space-between;
+}
+
+.app-bar .page-width {
+  padding-block: var(--s-4);
+}
+
+.app-brand {
+  gap: var(--s-3);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.app-bar nav,
+.page-end {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.app-bar nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border-bottom: 2px solid transparent;
+}
+
+.app-bar nav a:hover,
+.app-bar nav [aria-current] {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.app-page h1,
+.app-page h2 {
+  line-height: 1.14;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.app-page h1 {
+  font-size: clamp(32px, 5vw, 58px);
+}
+
+.app-page h2 {
+  font-size: clamp(23px, 3vw, 30px);
+}
+
+.support-intro {
+  padding: clamp(24px, 5vw, 56px);
+  border-radius: var(--r-l);
+  background: linear-gradient(90deg, #121317 0%, #121317 37%, rgba(18,19,23,.94) 49%, transparent 83%),
+    url('../img/hero-1280.webp') right 56% / 65% auto no-repeat, var(--surface);
+}
+
+.support-intro h1 {
+  max-width: 12em;
+}
+
+.support-intro p {
+  margin-block: var(--s-5);
+  color: #d3d5da;
+  max-width: 43ch;
+}
+
+.support-mail {
+  display: inline-block;
+  max-width: 100%;
+  border-radius: var(--r-m);
+  padding: 14px var(--s-5);
+  font-weight: 500;
+  background: #c92c24;
+  color: #fff;
+}
+
+.support-mail:hover {
+  background: #ae221c;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(270px, 1fr);
+  gap: clamp(32px, 6vw, 72px);
+  margin-block: var(--s-7);
+  align-items: start;
+}
+
+.questions h2 {
+  margin-bottom: var(--s-5);
+}
+
+.questions details {
+  border-top: 1px solid var(--border);
+}
+
+.questions details:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.questions summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--s-4);
+  padding-block: 20px;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.questions summary::-webkit-details-marker {
+  display: none;
+}
+
+.questions summary::after {
+  content: '+';
+  font-size: 24px;
+  color: #ff746b;
+  line-height: 1;
+}
+
+.questions details[open] summary::after {
+  content: '−';
+}
+
+.questions p,
+.guide p {
+  color: #bec2c9;
+  margin-bottom: var(--s-4);
+}
+
+.questions p:last-child {
+  margin-bottom: var(--s-5);
+}
+
+.guide {
+  background: var(--surface);
+  padding: var(--s-5);
+  border-radius: var(--r-m);
+  border: 1px solid var(--border);
+}
+
+.guide h2 {
+  font-size: 22px;
+  margin-bottom: var(--s-3);
+}
+
+.guide a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  border-top: 1px solid var(--border);
+  padding-top: var(--s-4);
+  color: #ff8279;
+  font-weight: 500;
+}
+
+.guide a:hover {
+  text-decoration: underline;
+}
+
+.guide span {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.policy {
+  max-width: 740px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.75;
+  color: #c9cdd4;
+}
+
+.policy h1 {
+  font-size: clamp(23px, 5.85vw, 50px);
+}
+
+.policy h1,
+.policy h2,
+.policy strong,
+.policy a {
+  color: var(--text);
+}
+
+.policy h2 {
+  margin: var(--s-7) 0 var(--s-4);
+  font-size: clamp(22px, 3.5vw, 27px);
+}
+
+.policy-date {
+  color: var(--text-secondary);
+  margin: var(--s-3) 0 var(--s-6);
+  font-size: 14px;
+}
+
+.policy-intro {
+  border-left: 3px solid var(--accent);
+  padding-left: var(--s-5);
+  color: var(--text);
+  font-size: clamp(18px, 2.4vw, 21px);
+  line-height: 1.55;
+}
+
+.policy ul {
+  margin-block: var(--s-4);
+  padding-left: var(--s-5);
+}
+
+.policy li::marker {
+  color: #ff746b;
+}
+
+.policy li + li,
+.policy p + p {
+  margin-top: var(--s-3);
+}
+
+.page-end {
+  margin-top: var(--s-8);
+  padding: var(--s-6) 0 var(--s-7);
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 840px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+    margin-top: var(--s-6);
+  }
+
+  .support-intro {
+    background: linear-gradient(90deg, #121317 0%, rgba(18,19,23,.88) 52%, rgba(18,19,23,.5) 100%),
+      url('../img/hero-1280.webp') center / cover;
+  }
+}
+
+@media (max-width: 540px) {
+  .page-width {
+    width: calc(100% - 2 * var(--s-4));
+  }
+
+  .app-bar {
+    margin-bottom: var(--s-5);
+  }
+
+  .app-bar .page-width {
+    padding-bottom: var(--s-2);
+  }
+
+  .app-bar nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: var(--s-2);
+  }
+
+  .support-intro {
+    padding: var(--s-5) var(--s-4);
+    background: linear-gradient(0deg, #141519 0%, rgba(20,21,25,.89) 52%, rgba(20,21,25,.52) 100%),
+      url('../img/hero-1280.webp') 60% center / cover;
+  }
+
+  .support-intro h1 {
+    font-size: clamp(28px, 8vw, 36px);
+  }
+
+  .support-intro p {
+    margin-block: var(--s-4);
+  }
+
+  .policy h1 {
+    font-size: 7.15vw;
+  }
+
+  .questions summary {
+    font-size: 17px;
+  }
+
+  .policy {
+    font-size: 16px;
+  }
+}
